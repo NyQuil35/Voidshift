@@ -1,0 +1,30 @@
+VoidShift - vokal pitch + glitch plugin (VST3)
+
+TELEPITES (egyszer):
+1. Visual Studio Community (ingyenes): https://visualstudio.microsoft.com
+   Telepitesnel jelold be: "Desktop development with C++"
+2. CMake: https://cmake.org/download  (telepitesnel: "Add CMake to PATH")
+3. Git: https://git-scm.com
+
+FORDITAS:
+- Pakold ki a zip-et, majd jobb klikk a build_windows.bat fajlon -> "Futtatas rendszergazdakent".
+- Az elso fordulas ~5-10 perc (letolti a JUCE-t). Kesz, ha azt irja: KESZ!
+
+FL STUDIO:
+- Options -> Manage plugins -> Find installed plugins
+- A VoidShift az "Installed -> Effects" alatt jelenik meg. Mixer insert slotba tedd.
+- Ujrafordites elott vedd ki a pluginot az FL projektbol (zarolja a fajlt).
+
+PARAMETEREK:
+Pitch (-24..+12 felhang), Formant (0 = termeszetes hang, negativ = melyebb/nagyobb torok),
+Mix, Chance (glitch esely), Rate (glitch lepeshossz, hoszinkron), Stutter/Reverse/Tape stop/Gate,
+Crush, Decimate (csak a glitch reszekre), Output.
+A plugin kb. 120 ms kesleltetest jelent, ezt az FL automatikusan kompenzalja.
+
+FORDITAS GITHUB-ON (nem kell Visual Studio):
+1. github.com -> ingyenes fiok -> New repository (neve: VoidShift, Private is jo).
+2. "uploading an existing file" -> huzd be a kicsomagolt VoidShift mappa TARTALMAT (a .github mappaval egyutt) -> Commit changes.
+3. Actions ful -> "Build VoidShift" -> varj ~10 percet, amig zold pipa lesz.
+4. Kattints a futasra -> lent az Artifacts alatt toltsd le a VoidShift-VST3 fajlt, csomagold ki.
+5. A VoidShift.vst3 mappat told ide: C:\Program Files\Common Files\VST3
+6. FL Studio: Options -> Manage plugins -> Find installed plugins.
